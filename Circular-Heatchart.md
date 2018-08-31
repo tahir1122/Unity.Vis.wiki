@@ -9,3 +9,5 @@ It would be good to see if we can wrap all our data reading in here, so we can h
 *(You don't have to do this, just a suggestion)*
 
 Also take a look at the CustomMeshGenerator script. This is a good place to collect all of our mesh creation code.
+
+![heatchart](https://github.com/tahir1122/Unity.Vis/blob/master/Circular_Heatchart_Example.png)

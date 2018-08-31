@@ -14,8 +14,8 @@ We have chosen most commonly used visualizations and these projects work by read
  - Matrix
  - Zoomable treemap
  - [Circular Heatchart](https://github.com/tahir1122/Unity.Vis/wiki/Circular-Heatchart)
- - [Bubble chart](https://bitbucket.org/luad/unity.vis/wiki/Bubble%20Chart)
- - [Scatterplot](https://bitbucket.org/luad/unity.vis/wiki/Scatter-plot)
+ - [Bubble chart](https://github.com/tahir1122/Unity.Vis/wiki/Bubble-Chart)
+ - [Scatterplot](https://github.com/tahir1122/Unity.Vis/wiki/Scatterplot)
 
 ---
 

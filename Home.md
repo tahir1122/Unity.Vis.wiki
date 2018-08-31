@@ -13,7 +13,7 @@ We have chosen most commonly used visualizations and these projects work by read
  - [Stacked/Grouped Bars](https://github.com/tahir1122/Unity.Vis/wiki/Stacked-Bar-Chart)
  - Matrix
  - Zoomable treemap
- - [Circular Heatchart](https://bitbucket.org/luad/unity.vis/wiki/Circular%20Heatchart%20Example)
+ - [Circular Heatchart](https://github.com/tahir1122/Unity.Vis/wiki/Circular-Heatchart)
  - [Bubble chart](https://bitbucket.org/luad/unity.vis/wiki/Bubble%20Chart)
  - [Scatterplot](https://bitbucket.org/luad/unity.vis/wiki/Scatter-plot)
 

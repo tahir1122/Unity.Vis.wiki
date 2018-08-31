@@ -8,7 +8,7 @@ We have chosen most commonly used visualizations and these projects work by read
 
 ---
 
-##List of Visualizations
+#List of Visualizations
 
  - [Stacked/Grouped Bars](https://bitbucket.org/luad/unity.vis/wiki/Stacked%20bar%20chart)
  - Matrix

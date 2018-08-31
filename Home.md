@@ -25,7 +25,7 @@ We have chosen most commonly used visualizations and these projects work by read
 
 - We've started to design a generic data adaptor. ([Checkout this file](https://github.com/tahir1122/Unity.Vis/blob/master/DataAdapter.cs))
     - Currently has an implementation for csv files and a simple json reader. The json reader comes from here: [http://wiki.unity3d.com/index.php/SimpleJSON](http://wiki.unity3d.com/index.php/SimpleJSON)
-- [Custom Mesh Generation](https://bitbucket.org/luad/unity.vis/wiki/Custom%20Meshes)
+- [Custom Mesh Generation]()
 - [Selections & Data Binding](https://bitbucket.org/luad/unity.vis/wiki/Selection%20&%20Data%20Binding)
 
 ---

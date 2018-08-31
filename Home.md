@@ -23,7 +23,7 @@ We have chosen most commonly used visualizations and these projects work by read
 
 ## Generic utilities
 
-- We've started to design a generic data adaptor. ([Checkout this file](https://bitbucket.org/luad/Unity.Vis/src/aacc716a245c967bfbd58bb356539d6ee4d66e22/Example_Projects/Circular_Heatchart/Assets/DataAdaptor.cs?at=master&fileviewer=file-view-default))
+- We've started to design a generic data adaptor. ([Checkout this file](https://github.com/tahir1122/Unity.Vis/blob/master/DataAdapter.cs))
     - Currently has an implementation for csv files and a simple json reader. The json reader comes from here: [http://wiki.unity3d.com/index.php/SimpleJSON](http://wiki.unity3d.com/index.php/SimpleJSON)
 - [Custom Mesh Generation](https://bitbucket.org/luad/unity.vis/wiki/Custom%20Meshes)
 - [Selections & Data Binding](https://bitbucket.org/luad/unity.vis/wiki/Selection%20&%20Data%20Binding)
